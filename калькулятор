@@ -1,0 +1,25 @@
+# Алгоритм простого консольного калькулятора
+
+print("Добро пожаловать в калькулятор!")
+
+num1 = float(input("Введите первое число: "))
+operation = input("Выберите операцию (+, -, *, /): ")
+num2 = float(input("Введите второе число: "))
+
+if operation == "+":
+    result = num1 + num2
+    print("Результат:", result)
+elif operation == "-":
+    result = num1 - num2
+    print("Результат:", result)
+elif operation == "*":
+    result = num1 * num2
+    print("Результат:", result)
+elif operation == "/":
+    if num2 == 0:
+        print("Ошибка: деление на ноль невозможно!")
+    else:
+        result = num1 / num2
+        print("Результат:", result)
+else:
+    print("Ошибка: неизвестная операция.")
